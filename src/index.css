@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.information-heading{
+    color: red;
+}
+.active{
+    background: purple;
+    color : white;
+}
